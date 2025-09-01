@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+**/__pycache__/
+
+
+# Virtual environment
+venv/
+.env
+
+
+# Flask instance folder
+instance/
+
+# Databases
+*.sqlite
+
+# Logs
+logs/
+
+# Configuration files
+*.cfg
+*.ini
+
+# IDE files
+.idea/
+.vscode/
+
+# OS generated files
+.DS_Store
+.Thumbs.db
+
+
+# Temporary files
+*.tmp
+
+source/
+modules/tree_detection/ResNext-101_fold_01.pth
+
+detectron2/
